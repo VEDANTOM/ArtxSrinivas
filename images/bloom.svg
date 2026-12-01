@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <rect width="1200" height="900" fill="#5c2721"/>
+  <circle cx="520" cy="450" r="260" fill="#8b4a3f" opacity=".85"/>
+  <circle cx="690" cy="410" r="210" fill="#c98f80" opacity=".75"/>
+  <circle cx="610" cy="520" r="150" fill="#f1d5ca" opacity=".9"/>
+  <circle cx="610" cy="520" r="52" fill="#5c2721"/>
+</svg>
